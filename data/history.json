@@ -1,61 +1,61 @@
 {
-    "last_update": "2026-12-17 18:10",
-    "last_update_utc": "2026-12-17T18:10:39.118406Z",
-    "spot": 58.54,
+    "last_update": "2026-12-18 17:57",
+    "last_update_utc": "2026-12-18T17:57:24.414401Z",
+    "spot": 57.92,
     "data": [
         {
             "date": "2026-12-18",
-            "mstr_pain": 73.0,
-            "btc_pain": 50000.0,
-            "call_oi": 361062,
-            "put_oi": 252051,
+            "mstr_pain": 71.0,
+            "btc_pain": 45500.0,
+            "call_oi": 374826,
+            "put_oi": 249431,
             "is_monthly": true
         },
         {
             "date": "2026-12-24",
-            "mstr_pain": 75.0,
+            "mstr_pain": 60.0,
             "btc_pain": 62000.0,
-            "call_oi": 21780,
-            "put_oi": 51601,
+            "call_oi": 41840,
+            "put_oi": 52831,
             "is_monthly": false
         },
         {
             "date": "2026-12-31",
             "mstr_pain": 80.0,
-            "btc_pain": 47000.0,
-            "call_oi": 21322,
-            "put_oi": 44014,
+            "btc_pain": 46000.0,
+            "call_oi": 23868,
+            "put_oi": 44509,
             "is_monthly": false
         },
         {
             "date": "2027-01-08",
             "mstr_pain": 65.0,
-            "btc_pain": 47000.0,
-            "call_oi": 11884,
-            "put_oi": 20686,
+            "btc_pain": 45000.0,
+            "call_oi": 11991,
+            "put_oi": 21004,
             "is_monthly": false
         },
         {
             "date": "2027-01-15",
             "mstr_pain": 100.0,
-            "btc_pain": 47000.0,
-            "call_oi": 413945,
-            "put_oi": 224538,
+            "btc_pain": 45000.0,
+            "call_oi": 416892,
+            "put_oi": 223010,
             "is_monthly": true
         },
         {
             "date": "2027-01-22",
             "mstr_pain": 70.0,
             "btc_pain": 55000.0,
-            "call_oi": 19994,
-            "put_oi": 9652,
+            "call_oi": 20742,
+            "put_oi": 9754,
             "is_monthly": false
         },
         {
             "date": "2027-01-29",
             "mstr_pain": 70.0,
             "btc_pain": 55000.0,
-            "call_oi": 482,
+            "call_oi": 828,
             "put_oi": 5459,
             "is_monthly": false
         }
